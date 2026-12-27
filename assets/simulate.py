@@ -1,6 +1,6 @@
 """Run neGAT and record what the README figures need.
 
-    python assets/simulate.py run.npz --steps 400000 --seed 0
+    python assets/simulate.py run.npz --steps 300000 --seed 0
 """
 import argparse
 import sys
@@ -39,7 +39,7 @@ def simulate(path, steps, seed, agents):
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("path")
-    cli.add_argument("--steps", type=int, default=400_000)
+    cli.add_argument("--steps", type=int, default=300_000)
     cli.add_argument("--seed", type=int, default=0)
     cli.add_argument("--agents", type=int, default=512)
     a = cli.parse_args()
