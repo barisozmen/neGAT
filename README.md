@@ -6,7 +6,7 @@ The project explores a different approach to neuroevolution: instead of evolving
 
 ![Two animated maps: agents scattered at random after 400 steps, and a tight flock following the habitable zone after 300,000 steps](assets/migration.gif)
 
-*One season (200 steps) in the same population, before and after evolution. Teal marks where energy is gained, and dot color is each agent's energy. No agent is told where to go; migration emerges from selection alone.*
+*One season (200 steps) in the same population, before and after evolution. The brightest teal marks where energy is gained, and dot color is each agent's energy. No agent is told where to go; migration emerges from selection alone.*
 
 ## Core Idea
 
